@@ -2,7 +2,7 @@
 This Project been made in MERN (MongoDB, Express.js, React, Node.js)
 ## First Download the Project
 To Clone the Project in Command Line
-* git clone https://github.com/CianDickerHughes/countries-geo-guessing-assignment.git
+* `git clone https://github.com/CianDickerHughes/countries-geo-guessing-assignment.git`
 <br>or
 * Download the .zip folder ([Countries-Geo-Guessing](https://github.com/CianDickerHughes/countries-geo-guessing-assignment/archive/refs/heads/main.zip)) and extract/decompress the folder
 ## Running Project
