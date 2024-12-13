@@ -24,26 +24,29 @@ This Project been made in MERN (MongoDB, Express.js, React, Node.js)
 * This will start the Server at  `http://localhost:4000/` <br>
 ![3](https://github.com/user-attachments/assets/876b70c7-1297-4514-a29b-69f33379ba16)
 ### Running Project
-* When you have Both Client-Side and Server you the app is fully Working <br>
-![4](https://github.com/user-attachments/assets/d49d8c08-4845-4ad0-a09c-253d3eaff75c)
+* When you have both Client-Side and Server you the app is fully Working <br>
+![4](https://github.com/user-attachments/assets/238a54d6-0516-4d4f-b477-5b6808f860a1)
 ## Using The Project
 ### Home
-* To Navigate the Project you can uses the Navbar or the Buttons on the Home Page <br>
-![4](https://github.com/user-attachments/assets/d49d8c08-4845-4ad0-a09c-253d3eaff75c)<br>
+* To Navigate the Project you can use the Navbar or the Buttons on the Home Page <br>
+![4](https://github.com/user-attachments/assets/238a54d6-0516-4d4f-b477-5b6808f860a1)<br>
 ### Create
 * Add new Countries to the Database. fill out the form <br>
-![6](https://github.com/user-attachments/assets/ac2bf00b-d6c2-4b4d-9b42-1bd41515b6e1)
+![6](https://github.com/user-attachments/assets/23ba98ea-35ce-4f62-a434-69317b34368e)
 ### Read
 * Read All Countries from the Database <br>
-![7](https://github.com/user-attachments/assets/2e32632a-0e98-4779-bb92-cebb706f3b32)
+![7](https://github.com/user-attachments/assets/738a1ada-31ad-43fe-97d1-5d2606dbcf8e)
+* Edit Country from the Database. fill out the form <br>
+![13](https://github.com/user-attachments/assets/5ab07e82-5105-41a2-9339-83ce2a02be1a)
 ### Game
 * Play Countries Geo Guesser. Click Start Game <br>
-![8](https://github.com/user-attachments/assets/046bda3b-342d-4c21-ad92-6a9ee92fdaf6)
+![8](https://github.com/user-attachments/assets/d60030eb-9e11-4b96-8c7c-e71506d7e40e)
 * Pick any four Countries Buttons <br>
-![9](https://github.com/user-attachments/assets/d540d2b5-5fb8-479b-bcf5-541c54f7f1ef)
+![9](https://github.com/user-attachments/assets/1d881a71-96ce-43b4-bd09-8ca018a4fdb4)
 * Get Question Correct <br>
-![10](https://github.com/user-attachments/assets/5306e047-b13e-4139-bddf-70c5d9829504)
+![10](https://github.com/user-attachments/assets/a1857f04-d417-4196-94bc-5976e1312ed1)
 * Get Question Wrong <br>
-![11](https://github.com/user-attachments/assets/670c68c1-5552-4173-a5a9-4b890f6023f6)
+![11](https://github.com/user-attachments/assets/a6dd6ed5-5bbd-42a8-bf45-bff39132c826)
 * Game Over. Can Replay Game or go Home <br>
-![12](https://github.com/user-attachments/assets/8d232277-4878-477a-9c5c-dcb86a01d1e8)
+![12](https://github.com/user-attachments/assets/48114884-4b55-4f25-a743-fe9f0c3581db)
+
